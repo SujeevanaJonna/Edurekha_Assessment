@@ -1,0 +1,54 @@
+nohup: ignoring input
+/home/labuser/.local/lib/python3.10/site-packages/google/api_core/_python_version_support.py:275: FutureWarning: You are using a Python version (3.10.12) which Google will stop supporting in new releases of google.api_core once it reaches its end of life (2026-10-04). Please upgrade to the latest Python version, or at least Python 3.11, to continue receiving updates for google.api_core past that date.
+  warnings.warn(message, FutureWarning)
+/home/labuser/Assessment/rag_chain.py:7: FutureWarning: 
+
+All support for the `google.generativeai` package has ended. It will no longer be receiving 
+updates or bug fixes. Please switch to the `google.genai` package as soon as possible.
+See README for more details:
+
+https://github.com/google-gemini/deprecated-generative-ai-python/blob/main/README.md
+
+  import google.generativeai as genai
+INFO:     Started server process [21003]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+ERROR:    [Errno 98] error while attempting to bind on address ('127.0.0.1', 8000): address already in use
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+
+🌐 Starting server on http://127.0.0.1:8000
+📖 API docs: http://127.0.0.1:8000/docs
+
+
+============================================================
+🚀 TechGear RAG Chatbot - Startup
+============================================================
+
+📦 Generating 260 products...
+📄 Building knowledge base...
+✂️  Splitting text into chunks...
+   Created 45 chunks
+📝 Creating documents...
+🗂️  Initializing ChromaDB...
+✓ Chroma client initialized at /home/labuser/Assessment/chroma_db
+✓ Loaded existing Chroma collection 'techgear_kb'
+✓ Collection already has 45 documents; skipping re-ingest
+🧠 Building RAG responder...
+🔀 Building LangGraph workflow...
+✓ Workflow graph built with routing edges
+
+============================================================
+✓ Startup complete! Ready to chat.
+===============================INFO:     127.0.0.1:58814 - "POST /chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46984 - "POST /chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55096 - "POST /chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56466 - "POST /chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37272 - "POST /chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39082 - "POST /chat HTTP/1.1" 200 OK
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [20736]
+
+🛑 Shutting down...
